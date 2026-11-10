@@ -1,0 +1,215 @@
+{
+  "format": "scribe-free-exam/1",
+  "id": "class8-science-sample-1",
+  "title": {
+    "en": "Class 8 Science: sample paper 1",
+    "te": "8వ తరగతి సైన్స్: నమూనా ప్రశ్నపత్రం 1"
+  },
+  "instructions": {
+    "en": "Questions 1 to 7: choose one answer. Questions 8 to 10: say whether the sentence is true or false. Questions 11 to 13: enter a number. Questions 14 and 15: speak your answer; it will be recorded. You can go back and change any answer before you submit.",
+    "te": "1 నుండి 7 ప్రశ్నలు: ఒక సమాధానాన్ని ఎంచుకోండి. 8 నుండి 10 ప్రశ్నలు: వాక్యం ఒప్పా తప్పా చెప్పండి. 11 నుండి 13 ప్రశ్నలు: ఒక సంఖ్యను నమోదు చేయండి. 14, 15 ప్రశ్నలు: మీ సమాధానాన్ని మాట్లాడండి; అది రికార్డ్ అవుతుంది. సమర్పించే ముందు ఏ సమాధానాన్నైనా వెనక్కి వెళ్లి మార్చవచ్చు."
+  },
+  "languages": ["en", "te"],
+  "timeLimitMinutes": 30,
+  "announceAtMinutes": [15, 5, 1],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "marks": 1,
+      "text": {
+        "en": "Which gas do plants take in from the air to make their food?",
+        "te": "మొక్కలు తమ ఆహారాన్ని తయారు చేసుకోవడానికి గాలి నుండి ఏ వాయువును తీసుకుంటాయి?"
+      },
+      "choices": [
+        { "id": "a", "text": { "en": "Oxygen", "te": "ఆక్సిజన్" } },
+        { "id": "b", "text": { "en": "Carbon dioxide", "te": "కార్బన్ డయాక్సైడ్" } },
+        { "id": "c", "text": { "en": "Nitrogen", "te": "నైట్రోజన్" } },
+        { "id": "d", "text": { "en": "Hydrogen", "te": "హైడ్రోజన్" } }
+      ],
+      "answer": "b"
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "marks": 1,
+      "text": {
+        "en": "Which part of a cell controls all of its activities?",
+        "te": "కణంలోని అన్ని పనులను ఏ భాగం నియంత్రిస్తుంది?"
+      },
+      "choices": [
+        { "id": "a", "text": { "en": "Cell wall", "te": "కణ కవచం" } },
+        { "id": "b", "text": { "en": "Cytoplasm", "te": "కణద్రవ్యం" } },
+        { "id": "c", "text": { "en": "Nucleus", "te": "కేంద్రకం" } },
+        { "id": "d", "text": { "en": "Vacuole", "te": "రిక్తిక" } }
+      ],
+      "answer": "c"
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "marks": 1,
+      "text": {
+        "en": "Which of these is a good conductor of electricity?",
+        "te": "వీటిలో ఏది విద్యుత్తుకు మంచి వాహకం?"
+      },
+      "choices": [
+        { "id": "a", "text": { "en": "Copper", "te": "రాగి" } },
+        { "id": "b", "text": { "en": "Rubber", "te": "రబ్బరు" } },
+        { "id": "c", "text": { "en": "Plastic", "te": "ప్లాస్టిక్" } },
+        { "id": "d", "text": { "en": "Dry wood", "te": "ఎండిన కర్ర" } }
+      ],
+      "answer": "a"
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "marks": 1,
+      "text": {
+        "en": "Sound cannot travel through which of these?",
+        "te": "ధ్వని వీటిలో దేని ద్వారా ప్రయాణించలేదు?"
+      },
+      "choices": [
+        { "id": "a", "text": { "en": "Water", "te": "నీరు" } },
+        { "id": "b", "text": { "en": "Air", "te": "గాలి" } },
+        { "id": "c", "text": { "en": "Iron", "te": "ఇనుము" } },
+        { "id": "d", "text": { "en": "Empty space, a vacuum", "te": "శూన్య ప్రదేశం" } }
+      ],
+      "answer": "d"
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "marks": 1,
+      "text": {
+        "en": "Which kind of microorganism turns milk into curd?",
+        "te": "పాలను పెరుగుగా మార్చే సూక్ష్మజీవి ఏ రకానికి చెందినది?"
+      },
+      "choices": [
+        { "id": "a", "text": { "en": "Bacteria", "te": "బ్యాక్టీరియా" } },
+        { "id": "b", "text": { "en": "Virus", "te": "వైరస్" } },
+        { "id": "c", "text": { "en": "Algae", "te": "శైవలాలు" } },
+        { "id": "d", "text": { "en": "Protozoa", "te": "ప్రోటోజోవా" } }
+      ],
+      "answer": "a"
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "marks": 1,
+      "text": {
+        "en": "Which of these fuels causes the least air pollution when it burns?",
+        "te": "మండినప్పుడు వీటిలో ఏ ఇంధనం అతి తక్కువ వాయు కాలుష్యాన్ని కలిగిస్తుంది?"
+      },
+      "choices": [
+        { "id": "a", "text": { "en": "Coal", "te": "బొగ్గు" } },
+        { "id": "b", "text": { "en": "Petrol", "te": "పెట్రోలు" } },
+        { "id": "c", "text": { "en": "Diesel", "te": "డీజిల్" } },
+        { "id": "d", "text": { "en": "Compressed natural gas, C N G", "te": "సంపీడిత సహజ వాయువు, సీ ఎన్ జీ" } }
+      ],
+      "answer": "d"
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "marks": 1,
+      "text": {
+        "en": "Which force acts against motion between two surfaces that touch each other?",
+        "te": "ఒకదానికొకటి తాకుతున్న రెండు ఉపరితలాల మధ్య చలనాన్ని వ్యతిరేకించే బలం ఏది?"
+      },
+      "choices": [
+        { "id": "a", "text": { "en": "Friction", "te": "ఘర్షణ బలం" } },
+        { "id": "b", "text": { "en": "Magnetic force", "te": "అయస్కాంత బలం" } },
+        { "id": "c", "text": { "en": "Gravity", "te": "గురుత్వాకర్షణ బలం" } },
+        { "id": "d", "text": { "en": "Electrostatic force", "te": "స్థిర విద్యుత్ బలం" } }
+      ],
+      "answer": "a"
+    },
+    {
+      "id": "q8",
+      "type": "truefalse",
+      "marks": 1,
+      "text": {
+        "en": "Metals are usually good conductors of heat.",
+        "te": "లోహాలు సాధారణంగా ఉష్ణానికి మంచి వాహకాలు."
+      },
+      "answer": true
+    },
+    {
+      "id": "q9",
+      "type": "truefalse",
+      "marks": 1,
+      "text": {
+        "en": "The Moon gives out its own light.",
+        "te": "చంద్రుడు స్వయంగా కాంతిని ఇస్తాడు."
+      },
+      "answer": false
+    },
+    {
+      "id": "q10",
+      "type": "truefalse",
+      "marks": 1,
+      "text": {
+        "en": "All microorganisms are harmful to us.",
+        "te": "అన్ని సూక్ష్మజీవులు మనకు హాని చేస్తాయి."
+      },
+      "answer": false
+    },
+    {
+      "id": "q11",
+      "type": "number",
+      "marks": 2,
+      "text": {
+        "en": "A force of 20 newtons presses on an area of 4 square metres. What is the pressure, in pascals?",
+        "te": "4 చదరపు మీటర్ల వైశాల్యంపై 20 న్యూటన్ల బలం పనిచేస్తోంది. పీడనం ఎన్ని పాస్కల్‌లు?"
+      },
+      "answer": 5,
+      "tolerance": 0,
+      "unit": { "en": "pascals", "te": "పాస్కల్‌లు" }
+    },
+    {
+      "id": "q12",
+      "type": "number",
+      "marks": 2,
+      "text": {
+        "en": "A pendulum swings back and forth 20 times in 10 seconds. What is its frequency, in hertz?",
+        "te": "ఒక లోలకం 10 సెకన్లలో 20 సార్లు ఊగుతుంది. దాని పౌనఃపున్యం ఎన్ని హెర్ట్జ్‌లు?"
+      },
+      "answer": 2,
+      "tolerance": 0,
+      "unit": { "en": "hertz", "te": "హెర్ట్జ్‌లు" }
+    },
+    {
+      "id": "q13",
+      "type": "number",
+      "marks": 2,
+      "text": {
+        "en": "A ray of light falls on a flat mirror. The angle of incidence is 35 degrees. What is the angle of reflection, in degrees?",
+        "te": "ఒక కాంతి కిరణం సమతల దర్పణంపై పడుతుంది. పతన కోణం 35 డిగ్రీలు. పరావర్తన కోణం ఎన్ని డిగ్రీలు?"
+      },
+      "answer": 35,
+      "tolerance": 0,
+      "unit": { "en": "degrees", "te": "డిగ్రీలు" }
+    },
+    {
+      "id": "q14",
+      "type": "spoken",
+      "marks": 3,
+      "text": {
+        "en": "Why should we never touch electric switches with wet hands? Explain in two or three sentences.",
+        "te": "తడి చేతులతో విద్యుత్ స్విచ్‌లను ఎందుకు ఎప్పుడూ తాకకూడదు? రెండు మూడు వాక్యాలలో వివరించండి."
+      },
+      "maxSeconds": 120
+    },
+    {
+      "id": "q15",
+      "type": "spoken",
+      "marks": 3,
+      "text": {
+        "en": "Name three ways to reduce air pollution in your town, and explain how one of them helps.",
+        "te": "మీ ఊరిలో వాయు కాలుష్యాన్ని తగ్గించడానికి మూడు మార్గాలు చెప్పండి. వాటిలో ఒకటి ఎలా సహాయపడుతుందో వివరించండి."
+      },
+      "maxSeconds": 180
+    }
+  ]
+}

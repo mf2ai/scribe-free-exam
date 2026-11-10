@@ -1,0 +1,51 @@
+﻿row,id,marks,answer,tolerance,seconds,en,te
+title,class8-science-sample-1,,,,,Class 8 Science: sample paper 1,8వ తరగతి సైన్స్: నమూనా ప్రశ్నపత్రం 1
+instructions,,,,,,Questions 1 to 7: choose one answer. Questions 8 to 10: say whether the sentence is true or false. Questions 11 to 13: enter a number. Questions 14 and 15: speak your answer; it will be recorded. You can go back and change any answer before you submit.,"1 నుండి 7 ప్రశ్నలు: ఒక సమాధానాన్ని ఎంచుకోండి. 8 నుండి 10 ప్రశ్నలు: వాక్యం ఒప్పా తప్పా చెప్పండి. 11 నుండి 13 ప్రశ్నలు: ఒక సంఖ్యను నమోదు చేయండి. 14, 15 ప్రశ్నలు: మీ సమాధానాన్ని మాట్లాడండి; అది రికార్డ్ అవుతుంది. సమర్పించే ముందు ఏ సమాధానాన్నైనా వెనక్కి వెళ్లి మార్చవచ్చు."
+time,,,30,,,,
+announce,,,15;5;1,,,,
+mcq,q1,1,b,,,Which gas do plants take in from the air to make their food?,మొక్కలు తమ ఆహారాన్ని తయారు చేసుకోవడానికి గాలి నుండి ఏ వాయువును తీసుకుంటాయి?
+choice,a,,,,,Oxygen,ఆక్సిజన్
+choice,b,,,,,Carbon dioxide,కార్బన్ డయాక్సైడ్
+choice,c,,,,,Nitrogen,నైట్రోజన్
+choice,d,,,,,Hydrogen,హైడ్రోజన్
+mcq,q2,1,c,,,Which part of a cell controls all of its activities?,కణంలోని అన్ని పనులను ఏ భాగం నియంత్రిస్తుంది?
+choice,a,,,,,Cell wall,కణ కవచం
+choice,b,,,,,Cytoplasm,కణద్రవ్యం
+choice,c,,,,,Nucleus,కేంద్రకం
+choice,d,,,,,Vacuole,రిక్తిక
+mcq,q3,1,a,,,Which of these is a good conductor of electricity?,వీటిలో ఏది విద్యుత్తుకు మంచి వాహకం?
+choice,a,,,,,Copper,రాగి
+choice,b,,,,,Rubber,రబ్బరు
+choice,c,,,,,Plastic,ప్లాస్టిక్
+choice,d,,,,,Dry wood,ఎండిన కర్ర
+mcq,q4,1,d,,,Sound cannot travel through which of these?,ధ్వని వీటిలో దేని ద్వారా ప్రయాణించలేదు?
+choice,a,,,,,Water,నీరు
+choice,b,,,,,Air,గాలి
+choice,c,,,,,Iron,ఇనుము
+choice,d,,,,,"Empty space, a vacuum",శూన్య ప్రదేశం
+mcq,q5,1,a,,,Which kind of microorganism turns milk into curd?,పాలను పెరుగుగా మార్చే సూక్ష్మజీవి ఏ రకానికి చెందినది?
+choice,a,,,,,Bacteria,బ్యాక్టీరియా
+choice,b,,,,,Virus,వైరస్
+choice,c,,,,,Algae,శైవలాలు
+choice,d,,,,,Protozoa,ప్రోటోజోవా
+mcq,q6,1,d,,,Which of these fuels causes the least air pollution when it burns?,మండినప్పుడు వీటిలో ఏ ఇంధనం అతి తక్కువ వాయు కాలుష్యాన్ని కలిగిస్తుంది?
+choice,a,,,,,Coal,బొగ్గు
+choice,b,,,,,Petrol,పెట్రోలు
+choice,c,,,,,Diesel,డీజిల్
+choice,d,,,,,"Compressed natural gas, C N G","సంపీడిత సహజ వాయువు, సీ ఎన్ జీ"
+mcq,q7,1,a,,,Which force acts against motion between two surfaces that touch each other?,ఒకదానికొకటి తాకుతున్న రెండు ఉపరితలాల మధ్య చలనాన్ని వ్యతిరేకించే బలం ఏది?
+choice,a,,,,,Friction,ఘర్షణ బలం
+choice,b,,,,,Magnetic force,అయస్కాంత బలం
+choice,c,,,,,Gravity,గురుత్వాకర్షణ బలం
+choice,d,,,,,Electrostatic force,స్థిర విద్యుత్ బలం
+truefalse,q8,1,true,,,Metals are usually good conductors of heat.,లోహాలు సాధారణంగా ఉష్ణానికి మంచి వాహకాలు.
+truefalse,q9,1,false,,,The Moon gives out its own light.,చంద్రుడు స్వయంగా కాంతిని ఇస్తాడు.
+truefalse,q10,1,false,,,All microorganisms are harmful to us.,అన్ని సూక్ష్మజీవులు మనకు హాని చేస్తాయి.
+number,q11,2,5,0,,"A force of 20 newtons presses on an area of 4 square metres. What is the pressure, in pascals?",4 చదరపు మీటర్ల వైశాల్యంపై 20 న్యూటన్ల బలం పనిచేస్తోంది. పీడనం ఎన్ని పాస్కల్‌లు?
+unit,,,,,,pascals,పాస్కల్‌లు
+number,q12,2,2,0,,"A pendulum swings back and forth 20 times in 10 seconds. What is its frequency, in hertz?",ఒక లోలకం 10 సెకన్లలో 20 సార్లు ఊగుతుంది. దాని పౌనఃపున్యం ఎన్ని హెర్ట్జ్‌లు?
+unit,,,,,,hertz,హెర్ట్జ్‌లు
+number,q13,2,35,0,,"A ray of light falls on a flat mirror. The angle of incidence is 35 degrees. What is the angle of reflection, in degrees?",ఒక కాంతి కిరణం సమతల దర్పణంపై పడుతుంది. పతన కోణం 35 డిగ్రీలు. పరావర్తన కోణం ఎన్ని డిగ్రీలు?
+unit,,,,,,degrees,డిగ్రీలు
+spoken,q14,3,,,120,Why should we never touch electric switches with wet hands? Explain in two or three sentences.,తడి చేతులతో విద్యుత్ స్విచ్‌లను ఎందుకు ఎప్పుడూ తాకకూడదు? రెండు మూడు వాక్యాలలో వివరించండి.
+spoken,q15,3,,,180,"Name three ways to reduce air pollution in your town, and explain how one of them helps.",మీ ఊరిలో వాయు కాలుష్యాన్ని తగ్గించడానికి మూడు మార్గాలు చెప్పండి. వాటిలో ఒకటి ఎలా సహాయపడుతుందో వివరించండి.
