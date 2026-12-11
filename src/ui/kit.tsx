@@ -3,6 +3,7 @@
 import { forwardRef, useEffect, useRef, type ComponentRef, type ReactNode } from 'react';
 import {
   AccessibilityInfo,
+  Platform,
   Pressable,
   ScrollView,
   StyleSheet,
@@ -126,7 +127,10 @@ export function useFocusOnMount(dep: unknown = null) {
   const ref = useRef<ComponentRef<typeof View>>(null);
   useEffect(() => {
     const h = setTimeout(() => {
-      if (ref.current) AccessibilityInfo.sendAccessibilityEvent(ref.current, 'focus');
+      if (!ref.current) return;
+      // The web has no sendAccessibilityEvent: move the browser's focus to the heading instead.
+      if (Platform.OS === 'web') (ref.current as unknown as { focus?: () => void }).focus?.();
+      else AccessibilityInfo.sendAccessibilityEvent(ref.current, 'focus');
     }, 400);
     return () => clearTimeout(h);
   }, [dep]);
